@@ -1,1 +1,1 @@
-For more information please email the developer
+For more information please email the developer mailto:robertgloginja@gmail.com
