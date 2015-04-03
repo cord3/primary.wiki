@@ -9,4 +9,4 @@ After reading about the successes of [Trello](https://trello.com/) and [Slack](h
 Instead Cord3 was made public and here you are reading its story.
 
 ## About RMG Software
-For more information, please visit [NoiseDiary.com](http://www.noisediary.com)
+For information about RMG Software, please visit [NoiseDiary.com](http://www.noisediary.com)
