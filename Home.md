@@ -10,3 +10,5 @@ Instead Cord3 was made public and here you are reading its story.
 
 ## About RMG Software
 For information about RMG Software, please visit [NoiseDiary.com](http://www.noisediary.com)
+
+> Hello
